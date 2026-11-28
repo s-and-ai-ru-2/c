@@ -1,0 +1,80 @@
+{
+  "task": "R48-T049",
+  "created_at_utc": "2026-11-28T15:28:34.915978+00:00",
+  "baseline_hashes": {
+    "exercises/practice/zebra-puzzle/zebra_puzzle.c": "fea05bdb6415d98b7e47230459a43bb228b78f49ce8b79a7a9ebb60b7a19c4a4",
+    "exercises/practice/zebra-puzzle/zebra_puzzle.h": "2a72bae85ef4273812a6cd469bceb2a4bd75c4ee3303d63db8c160738fe70448"
+  },
+  "scenarios": [
+    {
+      "scenario": "correct reference",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "/Users/sabhya_abhay/Downloads/c/tools/course_checks/r48-t049.py"
+      ],
+      "expected_success": true,
+      "actual_exit_code": 0,
+      "actual_output": "Compiling tests.out\n./test_zebra_puzzle.c:29:test_resident_who_drinks_water:PASS\n./test_zebra_puzzle.c:30:test_resident_who_owns_zebra:PASS\n\n-----------------------\n2 Tests 0 Failures 0 Ignored \nOK\nRunner summary: 2 tests, 0 failures, 0 ignored.\n",
+      "learner_hashes_after_run": {
+        "exercises/practice/zebra-puzzle/zebra_puzzle.c": "fea05bdb6415d98b7e47230459a43bb228b78f49ce8b79a7a9ebb60b7a19c4a4",
+        "exercises/practice/zebra-puzzle/zebra_puzzle.h": "2a72bae85ef4273812a6cd469bceb2a4bd75c4ee3303d63db8c160738fe70448"
+      },
+      "passed": true
+    },
+    {
+      "scenario": "incorrect reference",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "/Users/sabhya_abhay/Downloads/c/tools/course_checks/r48-t049.py",
+        "--reference",
+        "/Users/sabhya_abhay/Downloads/c/work/R48-T049/failing_reference.c"
+      ],
+      "expected_success": false,
+      "actual_exit_code": 1,
+      "actual_output": "Compiling tests.out\n./test_zebra_puzzle.c:15:test_resident_who_drinks_water:FAIL: Expected 'Norwegian' Was 'Incorrect resident'\n./test_zebra_puzzle.c:22:test_resident_who_owns_zebra:FAIL: Expected 'Japanese' Was 'Incorrect resident'\n\n-----------------------\n2 Tests 2 Failures 0 Ignored \nFAIL\nmake: *** [test] Error 2\nRunner summary: 2 tests, 2 failures, 0 ignored.\n",
+      "learner_hashes_after_run": {
+        "exercises/practice/zebra-puzzle/zebra_puzzle.c": "fea05bdb6415d98b7e47230459a43bb228b78f49ce8b79a7a9ebb60b7a19c4a4",
+        "exercises/practice/zebra-puzzle/zebra_puzzle.h": "2a72bae85ef4273812a6cd469bceb2a4bd75c4ee3303d63db8c160738fe70448"
+      },
+      "passed": true
+    },
+    {
+      "scenario": "empty test selection",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "/Users/sabhya_abhay/Downloads/c/tools/course_checks/r48-t049.py",
+        "--empty-selection"
+      ],
+      "expected_success": false,
+      "actual_exit_code": 2,
+      "actual_output": "ERROR: No tests were executed.\nCompiling tests.out\n\n-----------------------\n0 Tests 0 Failures 0 Ignored \nOK\nRunner summary: 0 tests, 0 failures, 0 ignored.\n",
+      "learner_hashes_after_run": {
+        "exercises/practice/zebra-puzzle/zebra_puzzle.c": "fea05bdb6415d98b7e47230459a43bb228b78f49ce8b79a7a9ebb60b7a19c4a4",
+        "exercises/practice/zebra-puzzle/zebra_puzzle.h": "2a72bae85ef4273812a6cd469bceb2a4bd75c4ee3303d63db8c160738fe70448"
+      },
+      "passed": true
+    },
+    {
+      "scenario": "interrupted run",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "/Users/sabhya_abhay/Downloads/c/tools/course_checks/r48-t049.py",
+        "--pause-after-copy"
+      ],
+      "actual_exit_code": 130,
+      "actual_output": "\nRunner interrupted; temporary directory cleanup requested.\n",
+      "temporary_directory": "/var/folders/d0/ks6g2p9n0y3gm6qrd4mtj7z80000gn/T/r48-t049-7mcdnlcn/zebra-puzzle",
+      "temporary_directory_removed": true,
+      "learner_hashes_after_run": {
+        "exercises/practice/zebra-puzzle/zebra_puzzle.c": "fea05bdb6415d98b7e47230459a43bb228b78f49ce8b79a7a9ebb60b7a19c4a4",
+        "exercises/practice/zebra-puzzle/zebra_puzzle.h": "2a72bae85ef4273812a6cd469bceb2a4bd75c4ee3303d63db8c160738fe70448"
+      },
+      "passed": true
+    }
+  ],
+  "final_learner_hashes": {
+    "exercises/practice/zebra-puzzle/zebra_puzzle.c": "fea05bdb6415d98b7e47230459a43bb228b78f49ce8b79a7a9ebb60b7a19c4a4",
+    "exercises/practice/zebra-puzzle/zebra_puzzle.h": "2a72bae85ef4273812a6cd469bceb2a4bd75c4ee3303d63db8c160738fe70448"
+  },
+  "all_scenarios_passed": true
+}
