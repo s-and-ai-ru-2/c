@@ -1,0 +1,90 @@
+Scenario: maintained reference
+Reference: example.c
+Enabled canonical tests: 14
+Command return code: 0
+Unity summary: 15 tests, 0 failures, 0 ignored
+Expected: 15 tests, 0 failures, 0 ignored
+
+Output:
+Compiling tests.out
+./test_isogram.c:95:test_null:[42mPASS[00m
+./test_isogram.c:97:test_empty_string:[42mPASS[00m
+./test_isogram.c:98:test_isogram_with_only_lower_case_characters:[42mPASS[00m
+./test_isogram.c:99:test_word_with_one_duplicated_character:[42mPASS[00m
+./test_isogram.c:101:test_word_with_one_duplicated_character_from_the_end_of_the_alphabet:[42mPASS[00m
+./test_isogram.c:102:test_longest_reported_english_isogram:[42mPASS[00m
+./test_isogram.c:103:test_word_with_duplicated_character_in_mixed_case:[42mPASS[00m
+./test_isogram.c:104:test_word_with_duplicated_character_in_mixed_case_lowercase_first:[42mPASS[00m
+./test_isogram.c:105:test_hypothetical_isogrammic_word_with_hyphen:[42mPASS[00m
+./test_isogram.c:106:test_hypothetical_word_with_duplicated_character_following_hyphen:[42mPASS[00m
+./test_isogram.c:107:test_isogram_with_duplicated_hyphen:[42mPASS[00m
+./test_isogram.c:108:test_made_up_name_that_is_an_isogram:[42mPASS[00m
+./test_isogram.c:109:test_duplicated_character_in_the_middle:[42mPASS[00m
+./test_isogram.c:110:test_same_first_and_last_characters:[42mPASS[00m
+./test_isogram.c:111:test_word_with_duplicated_character_and_with_two_hyphens:[42mPASS[00m
+
+-----------------------
+15 Tests 0 Failures 0 Ignored 
+[42mOK[00m
+
+
+Scenario: deliberately failing reference
+Reference: failing.c
+Enabled canonical tests: 14
+Command return code: 2
+Unity summary: 15 tests, 6 failures, 0 ignored
+Expected: non-zero return code and at least one assertion failure
+
+Output:
+Compiling tests.out
+./test_isogram.c:95:test_null:[42mPASS[00m
+./test_isogram.c:20:test_empty_string:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_isogram.c:25:test_isogram_with_only_lower_case_characters:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_isogram.c:99:test_word_with_one_duplicated_character:[42mPASS[00m
+./test_isogram.c:101:test_word_with_one_duplicated_character_from_the_end_of_the_alphabet:[42mPASS[00m
+./test_isogram.c:41:test_longest_reported_english_isogram:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_isogram.c:103:test_word_with_duplicated_character_in_mixed_case:[42mPASS[00m
+./test_isogram.c:104:test_word_with_duplicated_character_in_mixed_case_lowercase_first:[42mPASS[00m
+./test_isogram.c:57:test_hypothetical_isogrammic_word_with_hyphen:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_isogram.c:106:test_hypothetical_word_with_duplicated_character_following_hyphen:[42mPASS[00m
+./test_isogram.c:68:test_isogram_with_duplicated_hyphen:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_isogram.c:73:test_made_up_name_that_is_an_isogram:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_isogram.c:109:test_duplicated_character_in_the_middle:[42mPASS[00m
+./test_isogram.c:110:test_same_first_and_last_characters:[42mPASS[00m
+./test_isogram.c:111:test_word_with_duplicated_character_and_with_two_hyphens:[42mPASS[00m
+
+-----------------------
+15 Tests 6 Failures 0 Ignored 
+[41mFAIL[00m
+make: *** [test] Error 6
+
+
+Scenario: empty canonical selection
+Reference: example.c
+Enabled canonical tests: 0
+Command return code: 0
+Unity summary: 15 tests, 0 failures, 14 ignored
+Expected: 15 total tests, 0 failures, 14 ignored (1 active test)
+
+Output:
+Compiling tests.out
+./test_isogram.c:109:test_null:[42mPASS[00m
+./test_isogram.c:20:test_empty_string:[43mIGNORE[00m
+./test_isogram.c:26:test_isogram_with_only_lower_case_characters:[43mIGNORE[00m
+./test_isogram.c:32:test_word_with_one_duplicated_character:[43mIGNORE[00m
+./test_isogram.c:39:test_word_with_one_duplicated_character_from_the_end_of_the_alphabet:[43mIGNORE[00m
+./test_isogram.c:45:test_longest_reported_english_isogram:[43mIGNORE[00m
+./test_isogram.c:51:test_word_with_duplicated_character_in_mixed_case:[43mIGNORE[00m
+./test_isogram.c:58:test_word_with_duplicated_character_in_mixed_case_lowercase_first:[43mIGNORE[00m
+./test_isogram.c:64:test_hypothetical_isogrammic_word_with_hyphen:[43mIGNORE[00m
+./test_isogram.c:71:test_hypothetical_word_with_duplicated_character_following_hyphen:[43mIGNORE[00m
+./test_isogram.c:77:test_isogram_with_duplicated_hyphen:[43mIGNORE[00m
+./test_isogram.c:83:test_made_up_name_that_is_an_isogram:[43mIGNORE[00m
+./test_isogram.c:89:test_duplicated_character_in_the_middle:[43mIGNORE[00m
+./test_isogram.c:95:test_same_first_and_last_characters:[43mIGNORE[00m
+./test_isogram.c:101:test_word_with_duplicated_character_and_with_two_hyphens:[43mIGNORE[00m
+
+-----------------------
+15 Tests 0 Failures 14 Ignored 
+[42mOK[00m
+
