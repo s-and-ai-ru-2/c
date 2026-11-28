@@ -1,0 +1,27 @@
+{
+  "exercise": "C:\\Users\\yuvra\\.qwenpaw\\workspaces\\default\\c-repo\\exercises\\practice\\space-age",
+  "config": "C:\\Users\\yuvra\\.qwenpaw\\workspaces\\default\\c-repo\\exercises\\practice\\space-age\\.meta\\config.json",
+  "solution": [
+    "space_age.c",
+    "space_age.h"
+  ],
+  "test": [
+    "test_space_age.c"
+  ],
+  "example": [
+    ".meta/example.c",
+    ".meta/example.h"
+  ],
+  "expected_cases": 9,
+  "refactor": "is_planet: remove mutable `result` local; return true per valid case; explicit `default: return false;`",
+  "refactored_make_cmd": [
+    "C:\\Program Files\\Git\\bin\\bash.exe",
+    "-c",
+    "CC=gcc make test"
+  ],
+  "original_make_cmd": [
+    "C:\\Program Files\\Git\\bin\\bash.exe",
+    "-c",
+    "CC=gcc make test"
+  ]
+}
