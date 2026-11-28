@@ -10,6 +10,7 @@ description = "single row"
 
 [a6e5a2a2-fc9a-4b47-9f4f-ed9ad9fbe4bd]
 description = "two rows"
+comment = "Smallest case that rejects the documented create_triangle mutant (triangle[i-1][j] + triangle[i-1][j-1] -> triangle[i-1][j] + triangle[i-1][j]): the interior value triangle[1][1] becomes 0 instead of 1. Original passes; mutant fails this assertion."
 
 [97206a99-79ba-4b04-b1c5-3c0fa1e16925]
 description = "three rows"
