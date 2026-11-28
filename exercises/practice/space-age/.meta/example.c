@@ -18,8 +18,6 @@ static const float factors[8] = {
 
 static bool is_planet(planet_t planet)
 {
-   bool result = false;
-
    switch (planet) {
       case MERCURY:
       case VENUS:
@@ -29,10 +27,10 @@ static bool is_planet(planet_t planet)
       case SATURN:
       case URANUS:
       case NEPTUNE:
-         result = true;
+         return true;
+      default:
+         return false;
    }
-
-   return result;
 }
 
 float age(planet_t planet, int64_t seconds)

@@ -1,0 +1,14 @@
+Compiling tests.out
+./test_pascals_triangle.c:163:test_no_rows:[42mPASS[00m
+./test_pascals_triangle.c:164:test_single_row:[42mPASS[00m
+./test_pascals_triangle.c:69:test_two_rows:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_pascals_triangle.c:83:test_three_rows:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_pascals_triangle.c:98:test_four_rows:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_pascals_triangle.c:114:test_five_rows:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_pascals_triangle.c:132:test_six_rows:[41mFAIL[00m: Expected TRUE Was FALSE
+./test_pascals_triangle.c:154:test_ten_rows:[41mFAIL[00m: Expected TRUE Was FALSE
+
+-----------------------
+8 Tests 6 Failures 0 Ignored 
+[41mFAIL[00m
+make: *** [makefile:22: test] Error 6

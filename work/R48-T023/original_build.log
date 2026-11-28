@@ -1,0 +1,13 @@
+Compiling tests.out
+./test_pascals_triangle.c:163:test_no_rows:[42mPASS[00m
+./test_pascals_triangle.c:164:test_single_row:[42mPASS[00m
+./test_pascals_triangle.c:165:test_two_rows:[42mPASS[00m
+./test_pascals_triangle.c:166:test_three_rows:[42mPASS[00m
+./test_pascals_triangle.c:167:test_four_rows:[42mPASS[00m
+./test_pascals_triangle.c:168:test_five_rows:[42mPASS[00m
+./test_pascals_triangle.c:169:test_six_rows:[42mPASS[00m
+./test_pascals_triangle.c:170:test_ten_rows:[42mPASS[00m
+
+-----------------------
+8 Tests 0 Failures 0 Ignored 
+[42mOK[00m

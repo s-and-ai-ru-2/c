@@ -1,0 +1,14 @@
+Compiling tests.out
+./test_space_age.c:63:test_age_on_earth:[42mPASS[00m
+./test_space_age.c:64:test_age_on_mercury:[42mPASS[00m
+./test_space_age.c:65:test_age_on_venus:[42mPASS[00m
+./test_space_age.c:66:test_age_on_mars:[42mPASS[00m
+./test_space_age.c:67:test_age_on_jupiter:[42mPASS[00m
+./test_space_age.c:68:test_age_on_saturn:[42mPASS[00m
+./test_space_age.c:69:test_age_on_uranus:[42mPASS[00m
+./test_space_age.c:70:test_age_on_neptune:[42mPASS[00m
+./test_space_age.c:71:test_invalid_planet_causes_error:[42mPASS[00m
+
+-----------------------
+9 Tests 0 Failures 0 Ignored 
+[42mOK[00m

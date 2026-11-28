@@ -1,0 +1,58 @@
+== tool versions ==
+C:\Users\yuvra\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\gcc.EXE: gcc.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+C:\Users\yuvra\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\mingw32-make.EXE: GNU Make 4.4.1
+python3: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+solution=['minesweeper.c', 'minesweeper.h'] test=['test_minesweeper.c'] example=['.meta/example.c', '.meta/example.h']
+intended cases (RUN_TEST): 12
+[PASS] all TEST_IGNORE removed in scratch copy (remaining=0)
+
+== make test (reference, all cases enabled) ==
+Compiling tests.out
+./test_minesweeper.c:267:test_annotate_no_rows:[42mPASS[00m
+./test_minesweeper.c:268:test_annotate_no_columns:[42mPASS[00m
+./test_minesweeper.c:269:test_annotate_no_mines:[42mPASS[00m
+./test_minesweeper.c:270:test_annotate_minefield_with_only_mines:[42mPASS[00m
+./test_minesweeper.c:271:test_annotate_mine_surrounded_by_spaces:[42mPASS[00m
+./test_minesweeper.c:272:test_annotate_space_surrounded_by_mines:[42mPASS[00m
+./test_minesweeper.c:273:test_annotate_horizontal_line:[42mPASS[00m
+./test_minesweeper.c:274:test_annotate_horizontal_line_mines_at_edges:[42mPASS[00m
+./test_minesweeper.c:275:test_annotate_vertical_line:[42mPASS[00m
+./test_minesweeper.c:276:test_annotate_vertical_line_mines_at_edges:[42mPASS[00m
+./test_minesweeper.c:277:test_annotate_cross:[42mPASS[00m
+./test_minesweeper.c:278:test_annotate_large_minefield:[42mPASS[00m
+
+-----------------------
+12 Tests 0 Failures 0 Ignored 
+[42mOK[00m
+
+[PASS] make test exit code == 0 (got 0)
+executed cases parsed from output: 12
+[PASS] executed cases == intended (12 == 12)
+[PASS] test run is not a zero-test run
+[PASS] no FAIL lines in Unity output
+
+== set_single_field operation / branch table ==
+  load minefield[row][col] (guard): 1
+  compare == '*': 1
+  conditional branch (return if mine): 1
+  load c = minefield[row][col]: 1
+  compare c == ' ': 1
+  store minefield[row][col]: 1
+  TOTAL per set_single_field call: 6 primitive ops (O(1))
+
+== scaling in the exercise domain (board rows x cols) ==
+  Let R=rows, C=cols, M=#mines.
+  set_single_field calls  = sum_{mines} |N(mine)|  <= 9*M
+  Each call is O(1) => total annotate work O(R*C + 9*M) = O(R*C).
+  Domain is a fixed-shape rectangle; no unbounded large-input
+  benchmark is invented. Fixed bound documented above.
+
+== timing (algorithm work vs startup/compilation) ==
+  compilation (make tests.out): 89.6 ms (excluded from algorithm timing)
+  tests.out wall (5 reps) median: 7.54 ms (min=6.89, max=10.24)
+  NOTE: this wall time is dominated by process startup + the fixed
+        12-case suite; it is NOT a scaling measurement. The scaling
+        statement is the O(R*C) operation table above.
+
+== summary ==
+all checks passed

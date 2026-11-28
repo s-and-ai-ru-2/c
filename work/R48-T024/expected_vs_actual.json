@@ -1,0 +1,107 @@
+{
+  "refactored": {
+    "expected": {
+      "tests": 9,
+      "failures": 0,
+      "ignored": 0,
+      "returncode": 0
+    },
+    "actual": {
+      "returncode": 0,
+      "tests": 9,
+      "failures": 0,
+      "ignored": 0,
+      "case_lines": [
+        [
+          "test_age_on_earth",
+          "PASS"
+        ],
+        [
+          "test_age_on_mercury",
+          "PASS"
+        ],
+        [
+          "test_age_on_venus",
+          "PASS"
+        ],
+        [
+          "test_age_on_mars",
+          "PASS"
+        ],
+        [
+          "test_age_on_jupiter",
+          "PASS"
+        ],
+        [
+          "test_age_on_saturn",
+          "PASS"
+        ],
+        [
+          "test_age_on_uranus",
+          "PASS"
+        ],
+        [
+          "test_age_on_neptune",
+          "PASS"
+        ],
+        [
+          "test_invalid_planet_causes_error",
+          "PASS"
+        ]
+      ]
+    }
+  },
+  "original": {
+    "expected": {
+      "tests": 9,
+      "failures": 0,
+      "ignored": 0,
+      "returncode": 0
+    },
+    "actual": {
+      "returncode": 0,
+      "tests": 9,
+      "failures": 0,
+      "ignored": 0,
+      "case_lines": [
+        [
+          "test_age_on_earth",
+          "PASS"
+        ],
+        [
+          "test_age_on_mercury",
+          "PASS"
+        ],
+        [
+          "test_age_on_venus",
+          "PASS"
+        ],
+        [
+          "test_age_on_mars",
+          "PASS"
+        ],
+        [
+          "test_age_on_jupiter",
+          "PASS"
+        ],
+        [
+          "test_age_on_saturn",
+          "PASS"
+        ],
+        [
+          "test_age_on_uranus",
+          "PASS"
+        ],
+        [
+          "test_age_on_neptune",
+          "PASS"
+        ],
+        [
+          "test_invalid_planet_causes_error",
+          "PASS"
+        ]
+      ]
+    }
+  },
+  "per_case_agree": true
+}
