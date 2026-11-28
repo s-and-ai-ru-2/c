@@ -1,0 +1,19 @@
+Compiling tests.out
+./test_word_count.c:472:test_count_one_word:[42mPASS[00m
+./test_word_count.c:473:test_count_one_of_each_word:[42mPASS[00m
+./test_word_count.c:474:test_multiple_occurrences_of_a_word:[42mPASS[00m
+./test_word_count.c:475:test_handles_cramped_lists:[42mPASS[00m
+./test_word_count.c:476:test_handles_expanded_lists:[42mPASS[00m
+./test_word_count.c:477:test_ignore_punctuation:[42mPASS[00m
+./test_word_count.c:478:test_include_numbers:[42mPASS[00m
+./test_word_count.c:479:test_normalize_case:[42mPASS[00m
+./test_word_count.c:480:test_with_apostrophes:[42mPASS[00m
+./test_word_count.c:481:test_with_quotations:[42mPASS[00m
+./test_word_count.c:482:test_substrings_from_the_beginning:[42mPASS[00m
+./test_word_count.c:483:test_multiple_spaces_not_detected_as_a_word:[42mPASS[00m
+./test_word_count.c:484:test_alternating_word_separators_not_detected_as_a_word:[42mPASS[00m
+./test_word_count.c:485:test_quotation_for_word_with_apostrophe:[42mPASS[00m
+
+-----------------------
+14 Tests 0 Failures 0 Ignored
+[42mOK[00m
