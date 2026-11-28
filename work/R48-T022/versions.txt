@@ -1,0 +1,5 @@
+python: Python 3.12.7
+platform: Windows-11-10.0.26200-SP0
+jinja2: 3.1.4
+gcc: gcc.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+make: GNU Make 4.4.1
