@@ -1,0 +1,33 @@
+{
+  "exercise": "C:\\Users\\yuvra\\.qwenpaw\\workspaces\\default\\c-repo\\exercises\\practice\\armstrong-numbers",
+  "config": "C:\\Users\\yuvra\\.qwenpaw\\workspaces\\default\\c-repo\\exercises\\practice\\armstrong-numbers\\.meta\\config.json",
+  "generator": "C:\\Users\\yuvra\\.qwenpaw\\workspaces\\default\\c-repo\\bin\\generate_tests",
+  "solution": [
+    "armstrong_numbers.c",
+    "armstrong_numbers.h"
+  ],
+  "test": [
+    "test_armstrong_numbers.c"
+  ],
+  "example": [
+    ".meta/example.c",
+    ".meta/example.h"
+  ],
+  "substituted": [
+    [
+      ".meta/example.c",
+      "armstrong_numbers.c"
+    ],
+    [
+      ".meta/example.h",
+      "armstrong_numbers.h"
+    ]
+  ],
+  "ignored_removed": 8,
+  "make_cmd": [
+    "C:\\Program Files\\Git\\bin\\bash.exe",
+    "-c",
+    "CC=gcc make test"
+  ],
+  "expected_cases": 9
+}
