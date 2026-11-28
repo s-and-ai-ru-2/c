@@ -4,12 +4,16 @@
 
 [49eb31c5-10a8-4180-9f7f-fea632ab87ef]
 description = "Black"
+comment = "Covered by test_black: color_code(BLACK) == 0. BLACK is the first enumerator (ordinal 0) in resistor_band_t; color_code() returns (uint16_t)color, so the enum-to-integer identity mapping is exercised at its zero base."
 
 [0a4df94b-92da-4579-a907-65040ce0b3fc]
 description = "White"
+comment = "Covered by test_white: color_code(WHITE) == 9. WHITE is the last enumerator (ordinal 9) in resistor_band_t; color_code() casts the enum to uint16_t, exercising the upper bound of the ten-band range."
 
 [5f81608d-f36f-4190-8084-f45116b6f380]
 description = "Orange"
+comment = "Covered by test_orange: color_code(ORANGE) == 3. ORANGE is the fourth enumerator (ordinal 3) in resistor_band_t; color_code() casts the enum to uint16_t, exercising a mid-range value distinct from the base and upper-bound cases."
 
 [581d68fa-f968-4be2-9f9d-880f2fb73cf7]
 description = "Colors"
+comment = "Covered by test_colors: colors() must return the full band_colors[] array in order BLACK..WHITE. The reference defines band_colors as a static const array indexed by the enum ordinal, so colors() returns a stable, ordered pointer."

@@ -1,0 +1,17 @@
+$ C:\Users\yuvra\AppData\Local\Programs\Python\Python312\python.exe --version
+$ C:\Users\yuvra\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\gcc.exe --version
+$ C:\Users\yuvra\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\mingw32-make.exe --version
+$ C:\Program Files\Git\bin\bash.exe -c CC=gcc make test
+
+== R48-T021 resistor-color check ==
+make return code : 0
+executed cases   : 4
+failures         : 0
+ignored          : 0
+  test_black: PASS
+  test_white: PASS
+  test_orange: PASS
+  test_colors: PASS
+
+OK: all intended cases pass against the reference; learner stub untouched.
+Evidence written to C:\Users\yuvra\.qwenpaw\workspaces\default\c-repo\work\R48-T021
