@@ -1,0 +1,44 @@
+{
+  "task": "R48-T048",
+  "exercise": "exercises/practice/word-count",
+  "metadata_check": "PASS: word-count metadata paths resolve inside the exercise\n  solution: word_count.c, word_count.h\n  test: test_word_count.c\n  example: .meta/example.c\n  editor: not declared (no editor files are configured for this exercise)",
+  "metadata_fixtures": [
+    {
+      "fixture": "missing-reference",
+      "expected": "non-zero; does not exist",
+      "actual": "exit 1; FAIL: files.example path 'missing-example.c' does not exist"
+    },
+    {
+      "fixture": "missing-test",
+      "expected": "non-zero; does not exist",
+      "actual": "exit 1; FAIL: files.test path 'missing-test.c' does not exist"
+    },
+    {
+      "fixture": "outside-exercise",
+      "expected": "non-zero; must stay inside the exercise",
+      "actual": "exit 1; FAIL: files.example path '../outside.c' must stay inside the exercise"
+    },
+    {
+      "fixture": "valid-control",
+      "expected": "exit 0",
+      "actual": "exit 0"
+    }
+  ],
+  "reference_tests": {
+    "executed": 14,
+    "failures": 0,
+    "ignored": 0,
+    "child_exit_code": 0
+  },
+  "scratch_only_changes": [
+    "copied .meta/example.c over word_count.c",
+    "removed 13 TEST_IGNORE() calls from test_word_count.c"
+  ],
+  "learner_working_tree_modified": false,
+  "tool_versions": {
+    "python": "3.13.15",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "make": "GNU Make 3.81",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+  }
+}
