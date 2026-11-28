@@ -1,0 +1,42 @@
+{
+  "exercise": "C:\\Users\\yuvra\\.qwenpaw\\workspaces\\default\\c-repo\\exercises\\practice\\resistor-color",
+  "config": "C:\\Users\\yuvra\\.qwenpaw\\workspaces\\default\\c-repo\\exercises\\practice\\resistor-color\\.meta\\config.json",
+  "solution": [
+    "resistor_color.c",
+    "resistor_color.h"
+  ],
+  "test": [
+    "test_resistor_color.c"
+  ],
+  "example": [
+    ".meta/example.c",
+    ".meta/example.h"
+  ],
+  "substituted": [
+    [
+      ".meta/example.c",
+      "resistor_color.c"
+    ],
+    [
+      ".meta/example.h",
+      "resistor_color.h"
+    ]
+  ],
+  "enabled": [
+    {
+      "file": "test_resistor_color.c",
+      "ignored_removed": 3
+    }
+  ],
+  "make_cmd": [
+    "C:\\Program Files\\Git\\bin\\bash.exe",
+    "-c",
+    "CC=gcc make test"
+  ],
+  "expected_cases": 4,
+  "expected": {
+    "tests": 4,
+    "failures": 0,
+    "ignored": 0
+  }
+}

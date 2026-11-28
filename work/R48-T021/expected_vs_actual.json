@@ -1,0 +1,32 @@
+{
+  "expected": {
+    "tests": 4,
+    "failures": 0,
+    "ignored": 0
+  },
+  "actual": {
+    "returncode": 0,
+    "tests": 4,
+    "failures": 0,
+    "ignored": 0,
+    "case_lines": [
+      [
+        "test_black",
+        "PASS"
+      ],
+      [
+        "test_white",
+        "PASS"
+      ],
+      [
+        "test_orange",
+        "PASS"
+      ],
+      [
+        "test_colors",
+        "PASS"
+      ]
+    ],
+    "parsed": true
+  }
+}

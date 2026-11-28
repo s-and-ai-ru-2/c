@@ -1,0 +1,9 @@
+Compiling tests.out
+./test_resistor_color.c:41:test_black:[42mPASS[00m
+./test_resistor_color.c:42:test_white:[42mPASS[00m
+./test_resistor_color.c:43:test_orange:[42mPASS[00m
+./test_resistor_color.c:44:test_colors:[42mPASS[00m
+
+-----------------------
+4 Tests 0 Failures 0 Ignored 
+[42mOK[00m
