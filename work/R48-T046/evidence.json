@@ -1,0 +1,140 @@
+{
+  "exercise": "run-length-encoding",
+  "tool_versions": {
+    "python": "3.13.15",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make": "GNU Make 3.81"
+  },
+  "unity": {
+    "reference": {
+      "tests": 13,
+      "failures": 0,
+      "ignored": 0,
+      "output": "Compiling tests.out\n./test_run_length_encoding.c:111:test_encode_empty_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:112:test_encode_single_characters_only_are_encoded_without_count:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:113:test_encode_string_with_no_single_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:114:test_encode_single_characters_mixed_with_repeated_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:115:test_encode_multiple_whitespace_mixed_in_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:116:test_encode_lowercase_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:117:test_decode_empty_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:118:test_decode_single_characters_only:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:119:test_decode_string_with_no_single_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:120:test_decode_single_characters_with_repeated_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:121:test_decode_multiple_whitespace_mixed_in_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:122:test_decode_lowercase_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:123:test_encode_followed_by_decode_gives_original_string:\u001b[42mPASS\u001b[00m\n\n-----------------------\n13 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n"
+    },
+    "alternative": {
+      "tests": 13,
+      "failures": 0,
+      "ignored": 0,
+      "output": "Compiling tests.out\n./test_run_length_encoding.c:111:test_encode_empty_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:112:test_encode_single_characters_only_are_encoded_without_count:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:113:test_encode_string_with_no_single_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:114:test_encode_single_characters_mixed_with_repeated_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:115:test_encode_multiple_whitespace_mixed_in_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:116:test_encode_lowercase_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:117:test_decode_empty_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:118:test_decode_single_characters_only:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:119:test_decode_string_with_no_single_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:120:test_decode_single_characters_with_repeated_characters:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:121:test_decode_multiple_whitespace_mixed_in_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:122:test_decode_lowercase_string:\u001b[42mPASS\u001b[00m\n./test_run_length_encoding.c:123:test_encode_followed_by_decode_gives_original_string:\u001b[42mPASS\u001b[00m\n\n-----------------------\n13 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n"
+    }
+  },
+  "sample_outputs": {
+    "reference": [
+      {
+        "operation": "encode",
+        "input": "",
+        "expected": "",
+        "actual": "",
+        "passed": true
+      },
+      {
+        "operation": "encode",
+        "input": "XYZ",
+        "expected": "XYZ",
+        "actual": "XYZ",
+        "passed": true
+      },
+      {
+        "operation": "encode",
+        "input": "AABBBCCCC",
+        "expected": "2A3B4C",
+        "actual": "2A3B4C",
+        "passed": true
+      },
+      {
+        "operation": "encode",
+        "input": "  hsqq qww  ",
+        "expected": "2 hs2q q2w2 ",
+        "actual": "2 hs2q q2w2 ",
+        "passed": true
+      },
+      {
+        "operation": "decode",
+        "input": "",
+        "expected": "",
+        "actual": "",
+        "passed": true
+      },
+      {
+        "operation": "decode",
+        "input": "XYZ",
+        "expected": "XYZ",
+        "actual": "XYZ",
+        "passed": true
+      },
+      {
+        "operation": "decode",
+        "input": "2A3B4C",
+        "expected": "AABBBCCCC",
+        "actual": "AABBBCCCC",
+        "passed": true
+      },
+      {
+        "operation": "decode",
+        "input": "2 hs2q q2w2 ",
+        "expected": "  hsqq qww  ",
+        "actual": "  hsqq qww  ",
+        "passed": true
+      }
+    ],
+    "alternative": [
+      {
+        "operation": "encode",
+        "input": "",
+        "expected": "",
+        "actual": "",
+        "passed": true
+      },
+      {
+        "operation": "encode",
+        "input": "XYZ",
+        "expected": "XYZ",
+        "actual": "XYZ",
+        "passed": true
+      },
+      {
+        "operation": "encode",
+        "input": "AABBBCCCC",
+        "expected": "2A3B4C",
+        "actual": "2A3B4C",
+        "passed": true
+      },
+      {
+        "operation": "encode",
+        "input": "  hsqq qww  ",
+        "expected": "2 hs2q q2w2 ",
+        "actual": "2 hs2q q2w2 ",
+        "passed": true
+      },
+      {
+        "operation": "decode",
+        "input": "",
+        "expected": "",
+        "actual": "",
+        "passed": true
+      },
+      {
+        "operation": "decode",
+        "input": "XYZ",
+        "expected": "XYZ",
+        "actual": "XYZ",
+        "passed": true
+      },
+      {
+        "operation": "decode",
+        "input": "2A3B4C",
+        "expected": "AABBBCCCC",
+        "actual": "AABBBCCCC",
+        "passed": true
+      },
+      {
+        "operation": "decode",
+        "input": "2 hs2q q2w2 ",
+        "expected": "  hsqq qww  ",
+        "actual": "  hsqq qww  ",
+        "passed": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "inputs": {
+    "exercise": "exercises/practice/nucleotide-count",
+    "solution_files": [
+      "nucleotide_count.c",
+      "nucleotide_count.h"
+    ],
+    "test_files": [
+      "test_nucleotide_count.c"
+    ],
+    "example_files": [
+      ".meta/example.c",
+      ".meta/example.h"
+    ],
+    "micro_example_source": "#include <stdio.h>\n#include <string.h>\n\nint main(void)\n{\n    char dna[] = \"GATT\";\n    printf(\"strlen: %zu\\n\", strlen(dna));\n    printf(\"sizeof: %zu\\n\", sizeof dna);\n    return 0;\n}\n"
+  },
+  "expected": {
+    "reference_tests": {
+      "executed": 5,
+      "failures": 0,
+      "ignored": 0
+    },
+    "micro_example_stdout": "strlen: 4\nsizeof: 5\n"
+  },
+  "actual": {
+    "reference_tests": {
+      "executed": 5,
+      "failures": 0,
+      "ignored": 0,
+      "returncode": 0
+    },
+    "reference_test_output": "Compiling tests.out\n./test_nucleotide_count.c:67:test_empty_strand:\u001b[42mPASS\u001b[00m\n./test_nucleotide_count.c:68:test_can_count_one_nucleotide_in_single_character_input:\u001b[42mPASS\u001b[00m\n./test_nucleotide_count.c:69:test_strand_with_repeated_nucleotide:\u001b[42mPASS\u001b[00m\n./test_nucleotide_count.c:70:test_strand_with_multiple_nucleotides:\u001b[42mPASS\u001b[00m\n./test_nucleotide_count.c:71:test_strand_with_invalid_nucleotides:\u001b[42mPASS\u001b[00m\n\n-----------------------\n5 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n",
+    "micro_example_stdout": "strlen: 4\nsizeof: 5\n",
+    "micro_example_returncode": 0
+  },
+  "tool_versions": {
+    "python": "Python 3.13.5",
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "make": "GNU Make 4.4.1"
+  }
+}
