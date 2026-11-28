@@ -1,0 +1,33 @@
+{
+  "exercise": "C:\\Users\\yuvra\\.qwenpaw\\workspaces\\default\\c-repo\\exercises\\practice\\pascals-triangle",
+  "config": "C:\\Users\\yuvra\\.qwenpaw\\workspaces\\default\\c-repo\\exercises\\practice\\pascals-triangle\\.meta\\config.json",
+  "solution": [
+    "pascals_triangle.c",
+    "pascals_triangle.h"
+  ],
+  "test": [
+    "test_pascals_triangle.c"
+  ],
+  "example": [
+    ".meta/example.c",
+    ".meta/example.h"
+  ],
+  "expected_cases": 8,
+  "named_case": "test_two_rows",
+  "mutation": {
+    "file": "pascals_triangle.c (substituted reference)",
+    "from": "triangle[i - 1][j] + triangle[i - 1][j - 1]",
+    "to": "triangle[i - 1][j] + triangle[i - 1][j]",
+    "kind": "output construction (create_triangle recurrence)"
+  },
+  "original_make_cmd": [
+    "C:\\Program Files\\Git\\bin\\bash.exe",
+    "-c",
+    "CC=gcc make test"
+  ],
+  "mutant_make_cmd": [
+    "C:\\Program Files\\Git\\bin\\bash.exe",
+    "-c",
+    "CC=gcc make test"
+  ]
+}

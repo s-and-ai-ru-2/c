@@ -37,3 +37,4 @@ description = "cross"
 
 [04a260f1-b40a-4e89-839e-8dd8525abe0e]
 description = "large minefield"
+comment = "R48-T025: scaling reference; set_single_field is O(1) per call, annotate is O(rows*cols)."

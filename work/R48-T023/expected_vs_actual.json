@@ -1,0 +1,96 @@
+{
+  "original": {
+    "expected": {
+      "tests": 8,
+      "failures": 0,
+      "ignored": 0,
+      "returncode": 0
+    },
+    "actual": {
+      "returncode": 0,
+      "tests": 8,
+      "failures": 0,
+      "ignored": 0,
+      "case_lines": [
+        [
+          "test_no_rows",
+          "PASS"
+        ],
+        [
+          "test_single_row",
+          "PASS"
+        ],
+        [
+          "test_two_rows",
+          "PASS"
+        ],
+        [
+          "test_three_rows",
+          "PASS"
+        ],
+        [
+          "test_four_rows",
+          "PASS"
+        ],
+        [
+          "test_five_rows",
+          "PASS"
+        ],
+        [
+          "test_six_rows",
+          "PASS"
+        ],
+        [
+          "test_ten_rows",
+          "PASS"
+        ]
+      ]
+    }
+  },
+  "mutant": {
+    "expected": {
+      "returncode": "non-zero",
+      "named_case_fails": "test_two_rows"
+    },
+    "actual": {
+      "returncode": 2,
+      "tests": 8,
+      "failures": 6,
+      "ignored": 0,
+      "case_lines": [
+        [
+          "test_no_rows",
+          "PASS"
+        ],
+        [
+          "test_single_row",
+          "PASS"
+        ],
+        [
+          "test_two_rows",
+          "FAIL"
+        ],
+        [
+          "test_three_rows",
+          "FAIL"
+        ],
+        [
+          "test_four_rows",
+          "FAIL"
+        ],
+        [
+          "test_five_rows",
+          "FAIL"
+        ],
+        [
+          "test_six_rows",
+          "FAIL"
+        ],
+        [
+          "test_ten_rows",
+          "FAIL"
+        ]
+      ]
+    }
+  }
+}
