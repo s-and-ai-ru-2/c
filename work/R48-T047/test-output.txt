@@ -1,0 +1,10 @@
+Compiling tests.out
+./test_nucleotide_count.c:67:test_empty_strand:[42mPASS[00m
+./test_nucleotide_count.c:68:test_can_count_one_nucleotide_in_single_character_input:[42mPASS[00m
+./test_nucleotide_count.c:69:test_strand_with_repeated_nucleotide:[42mPASS[00m
+./test_nucleotide_count.c:70:test_strand_with_multiple_nucleotides:[42mPASS[00m
+./test_nucleotide_count.c:71:test_strand_with_invalid_nucleotides:[42mPASS[00m
+
+-----------------------
+5 Tests 0 Failures 0 Ignored 
+[42mOK[00m
