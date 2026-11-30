@@ -3,6 +3,13 @@
 
 static const char CLOCK_FORMAT[] = "%02d:%02d";
 
+/*
+ * Normalize (hour, minute) into [0, 23] x [0, 59] in-place.
+ * Complexity: O(1) when *hour >= 0 and *minute >= 0 (0 loop iterations);
+ * O(|*minute| / 60 + |*hour| / 24) when negative offsets are supplied, because
+ * each while loop steps by +60 minutes or +24 hours until non-negative.
+ * Space: O(1) auxiliary memory.
+ */
 static void normalize_clock(int *hour, int *minute)
 {
    while (*minute < 0) {
