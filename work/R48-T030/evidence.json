@@ -1,0 +1,92 @@
+{
+  "task": "R48-T030",
+  "exercise": "scrabble-score",
+  "timestamp_utc": "2026-11-30T19:51:23.951143+00:00",
+  "tool_versions": {
+    "python": "3.15.2",
+    "cc_version": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make_version": "GNU Make 3.81",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "config_files": {
+    "solution": [
+      "scrabble_score.c",
+      "scrabble_score.h"
+    ],
+    "test": [
+      "test_scrabble_score.c"
+    ],
+    "example": [
+      ".meta/example.c",
+      ".meta/example.h"
+    ]
+  },
+  "reference_run": {
+    "returncode": 0,
+    "test_ignore_lines_removed": 10,
+    "summary_line": "11 Tests 0 Failures 0 Ignored",
+    "tests": 11,
+    "failures": 0,
+    "ignored": 0,
+    "stdout_tail": "Compiling tests.out\n./test_scrabble_score.c:71:test_lowercase_letter:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:72:test_uppercase_letter:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:73:test_valuable_letter:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:74:test_short_word:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:75:test_short_valuable_word:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:76:test_medium_word:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:77:test_medium_valuable_word:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:78:test_long_mixed_case_word:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:79:test_english_like_word:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:80:test_empty_input:\u001b[42mPASS\u001b[00m\n./test_scrabble_score.c:81:test_entire_alphabet_available:\u001b[42mPASS\u001b[00m\n\n-----------------------\n11 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n",
+    "stderr_tail": ""
+  },
+  "decision_table": [
+    {
+      "word": "a",
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "word": "A",
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "word": "f",
+      "expected": 4,
+      "actual": 4
+    },
+    {
+      "word": "at",
+      "expected": 2,
+      "actual": 2
+    },
+    {
+      "word": "zoo",
+      "expected": 12,
+      "actual": 12
+    },
+    {
+      "word": "street",
+      "expected": 6,
+      "actual": 6
+    },
+    {
+      "word": "quirky",
+      "expected": 22,
+      "actual": 22
+    },
+    {
+      "word": "OxyphenButazone",
+      "expected": 41,
+      "actual": 41
+    },
+    {
+      "word": "pinata",
+      "expected": 8,
+      "actual": 8
+    },
+    {
+      "word": "",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "word": "abcdefghijklmnopqrstuvwxyz",
+      "expected": 87,
+      "actual": 87
+    }
+  ],
+  "problems": []
+}
