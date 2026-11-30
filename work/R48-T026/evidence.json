@@ -1,0 +1,55 @@
+{
+  "task": "R48-T026",
+  "exercise": "protein-translation",
+  "timestamp_utc": "2026-11-30T19:41:04.874805+00:00",
+  "tool_versions": {
+    "python": "3.15.2",
+    "cc_version": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make_version": "GNU Make 3.81",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "config_files": {
+    "solution": [
+      "protein_translation.c",
+      "protein_translation.h"
+    ],
+    "test": [
+      "test_protein_translation.c"
+    ],
+    "example": [
+      ".meta/example.c",
+      ".meta/example.h"
+    ]
+  },
+  "reference_run": {
+    "label": "reference",
+    "returncode": 0,
+    "test_ignore_lines_removed": 29,
+    "summary_line": "30 Tests 0 Failures 0 Ignored",
+    "tests": 30,
+    "failures": 0,
+    "ignored": 0,
+    "stdout_tail": "Compiling tests.out\n./test_protein_translation.c:359:test_empty_rna_sequence_results_in_no_proteins:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:360:test_methionine_rna_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:361:test_phenylalanine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:362:test_phenylalanine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:363:test_leucine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:364:test_leucine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:365:test_serine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:366:test_serine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:367:test_serine_rna_sequence_3:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:368:test_serine_rna_sequence_4:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:369:test_tyrosine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:370:test_tyrosine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:371:test_cysteine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:372:test_cysteine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:373:test_tryptophan_rna_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:374:test_stop_codon_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:375:test_stop_codon_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:376:test_stop_codon_rna_sequence_3:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:377:test_sequence_of_two_protein_codons_translates_into_proteins:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:379:test_sequence_of_two_different_protein_codons_translates_into_proteins:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:380:test_translate_rna_strand_into_correct_protein_list:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:381:test_translation_stops_if_stop_codon_at_beginning_of_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:382:test_translation_stops_if_stop_codon_at_end_of_two_codon_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:384:test_translation_stops_if_stop_codon_at_end_of_three_codon_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:386:test_translation_stops_if_stop_codon_in_middle_of_three_codon_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:388:test_translation_stops_if_stop_codon_in_middle_of_six_codon_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:390:test_sequence_of_two_non_stop_codons_does_not_translate_to_a_stop_codon:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:391:test_unknown_amino_acids_not_part_of_a_codon_can_t_translate:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:392:test_incomplete_rna_sequence_can_t_translate:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:394:test_incomplete_rna_sequence_can_translate_if_valid_until_a_stop_codon:\u001b[42mPASS\u001b[00m\n\n-----------------------\n30 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n",
+    "stderr_tail": ""
+  },
+  "alternative_run": {
+    "label": "alternative",
+    "returncode": 0,
+    "test_ignore_lines_removed": 29,
+    "summary_line": "30 Tests 0 Failures 0 Ignored",
+    "tests": 30,
+    "failures": 0,
+    "ignored": 0,
+    "stdout_tail": "Compiling tests.out\n./test_protein_translation.c:359:test_empty_rna_sequence_results_in_no_proteins:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:360:test_methionine_rna_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:361:test_phenylalanine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:362:test_phenylalanine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:363:test_leucine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:364:test_leucine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:365:test_serine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:366:test_serine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:367:test_serine_rna_sequence_3:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:368:test_serine_rna_sequence_4:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:369:test_tyrosine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:370:test_tyrosine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:371:test_cysteine_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:372:test_cysteine_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:373:test_tryptophan_rna_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:374:test_stop_codon_rna_sequence_1:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:375:test_stop_codon_rna_sequence_2:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:376:test_stop_codon_rna_sequence_3:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:377:test_sequence_of_two_protein_codons_translates_into_proteins:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:379:test_sequence_of_two_different_protein_codons_translates_into_proteins:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:380:test_translate_rna_strand_into_correct_protein_list:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:381:test_translation_stops_if_stop_codon_at_beginning_of_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:382:test_translation_stops_if_stop_codon_at_end_of_two_codon_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:384:test_translation_stops_if_stop_codon_at_end_of_three_codon_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:386:test_translation_stops_if_stop_codon_in_middle_of_three_codon_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:388:test_translation_stops_if_stop_codon_in_middle_of_six_codon_sequence:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:390:test_sequence_of_two_non_stop_codons_does_not_translate_to_a_stop_codon:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:391:test_unknown_amino_acids_not_part_of_a_codon_can_t_translate:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:392:test_incomplete_rna_sequence_can_t_translate:\u001b[42mPASS\u001b[00m\n./test_protein_translation.c:394:test_incomplete_rna_sequence_can_translate_if_valid_until_a_stop_codon:\u001b[42mPASS\u001b[00m\n\n-----------------------\n30 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n",
+    "stderr_tail": ""
+  },
+  "stub_hashes_before": {
+    "protein_translation.c": "d2728343a01af86628970d9ced7053d3aecda03292a3c6d5e3fac3d70d185704",
+    "protein_translation.h": "12a23c245ace5db05d261f07ec69a4fb96b9ca726e5048341677d3ad0b41f776"
+  },
+  "stub_hashes_after": {
+    "protein_translation.c": "d2728343a01af86628970d9ced7053d3aecda03292a3c6d5e3fac3d70d185704",
+    "protein_translation.h": "12a23c245ace5db05d261f07ec69a4fb96b9ca726e5048341677d3ad0b41f776"
+  },
+  "problems": []
+}
