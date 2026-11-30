@@ -11,21 +11,15 @@
 
 ## Supported Input Sizes & Measurements
 
-To isolate algorithm work from compilation and process-startup overhead, `work/R48-T045/check.py` compiles a C harness with the exercise's flags (`-std=c99 -Wall -Wextra -pedantic -Werror`), asserts `strcmp(clock_create(0, -N).text, "00:00") == 0` before timing, and measures only the in-process `clock_create(0, -N)` call via `clock_gettime(CLOCK_MONOTONIC, ...)` across 5 repetitions per size:
+To isolate algorithm work from compilation and process-startup overhead, `work/R48-T045/check.py` compiles a C harness with the exercise's flags (`-std=c99 -Wall -Wextra -pedantic -Werror`), validates `clock_create(0, -N)` before timing, warms each code path, and measures batches of 10 in-process calls via `clock_gettime(CLOCK_MONOTONIC, ...)`. It collects 9 samples per size and records the samples, medians, tools, and run status in `work/R48-T045/evidence.json`.
 
-| Negative Minute Offset (`N`) | `while (*minute < 0)` Iterations | `while (*hour < 0)` Iterations | Repetitions (ns) | Median (ns) |
-| --- | --- | --- | --- | --- |
-| `144,000` | `2,400` | `100` | `8000, 8000, 9000, 9000, 8000` | `8,000` |
-| `1,440,000` | `24,000` | `1,000` | `83000, 84000, 83000, 84000, 84000` | `84,000` |
-| `14,400,000` | `240,000` | `10,000` | `832000, 828000, 828000, 830000, 833000` | `830,000` |
-
-Scaling is linear (`~10x` input offset yields `~10x` median execution time).
+The benchmark uses negative minute offsets of `144,000`, `1,440,000`, and `14,400,000`, which exercise 2,400 / 24,000 / 240,000 minute-loop iterations and 100 / 1,000 / 10,000 hour-loop iterations. Since wall-clock timings vary across runs and machines, the check requires only that each 10x input increase produces at least a 2x median-time increase; it does not treat a small ordering difference caused by timing noise as a failure. The evidence file is refreshed at the start of every run and records `running`, `passed`, or `failed`, so an old pass is never left looking like the result of a failed rerun.
 
 ## Limit of the Conclusion
 
-- Measurements were collected with unoptimized `-std=c99` (`-O0` default, matching `exercises/practice/clock/makefile`) using Apple clang `21.0.0`; optimizing compilers (`-O2`) may fold constant-step loops into division/remainder instructions, and `int` inputs are bounded by `INT_MIN` (`-2^31` on 32-bit `int`).
+- Measurements use unoptimized `-std=c99` (the compiler default, matching `exercises/practice/clock/makefile`). Optimizing compilers (`-O2`) may fold constant-step loops into division/remainder instructions, and `int` inputs are bounded by the platform's `INT_MIN` and `INT_MAX`.
 - No speedup is claimed or implemented; this study documents the existing reference behavior.
 
 ## Verification
 
-Run `python3 work/R48-T045/check.py` to execute all 52 Unity tests against `.meta/example.c` and reproduce the 5-repetition scaling measurements in `work/R48-T045/evidence.json`.
+Run `python3 work/R48-T045/check.py` to execute all Unity tests against `.meta/example.c` and collect a fresh set of scaling measurements in `work/R48-T045/evidence.json`. The recorded timing values are machine- and run-specific; consult that evidence file for the latest result.
