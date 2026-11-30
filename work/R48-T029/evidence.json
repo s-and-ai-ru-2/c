@@ -1,0 +1,49 @@
+{
+  "task": "R48-T029",
+  "exercise": "react",
+  "timestamp_utc": "2026-11-30T19:49:24.327944+00:00",
+  "tool_versions": {
+    "python": "3.15.2",
+    "cc_version": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make_version": "GNU Make 3.81",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "learner_file_hashes": {
+    "react.c": "a98932585dd94a4969ada01cea7f8845a8ed53b1a6e2c445ca057cbb49359ee9",
+    "react.h": "586b36d199d2c983fc4f1a043e29e4ad9b2902156503b3aace92850a5a829748"
+  },
+  "scenarios": {
+    "reference": {
+      "returncode": 0,
+      "summary_line": "14 Tests 0 Failures 0 Ignored",
+      "tests": 14,
+      "failures": 0,
+      "ignored": 0,
+      "stdout_tail": "Compiling tests.out\n./test_react.c:318:test_input_cells_have_value:\u001b[42mPASS\u001b[00m\n./test_react.c:319:test_input_cells_value_can_be_set:\u001b[42mPASS\u001b[00m\n./test_react.c:320:test_compute_cells_calculate_initial_value:\u001b[42mPASS\u001b[00m\n./test_react.c:321:test_compute_cells_take_inputs_in_the_right_order:\u001b[42mPASS\u001b[00m\n./test_react.c:322:test_compute_cells_update_value_when_dependencies_are_changed:\u001b[42mPASS\u001b[00m\n./test_react.c:323:test_compute_cells_can_depend_on_other_compute_cells:\u001b[42mPASS\u001b[00m\n./test_react.c:324:test_compute_cells_fire_callbacks:\u001b[42mPASS\u001b[00m\n./test_react.c:325:test_callbacks_only_fire_on_change:\u001b[42mPASS\u001b[00m\n./test_react.c:326:test_callbacks_do_not_report_already_reported_values:\u001b[42mPASS\u001b[00m\n./test_react.c:327:test_callbacks_can_fire_from_multiple_cells:\u001b[42mPASS\u001b[00m\n./test_react.c:328:test_callbacks_can_be_added_and_removed:\u001b[42mPASS\u001b[00m\n./test_react.c:330:test_removing_a_callback_multiple_times_doesnt_interfere_with_other_callbacks:\u001b[42mPASS\u001b[00m\n./test_react.c:332:test_callbacks_only_called_once_even_if_multiple_dependencies_change:\u001b[42mPASS\u001b[00m\n./test_react.c:334:test_callbacks_not_called_if_dependencies_change_but_output_value_doesnt_change:\u001b[42mPASS\u001b[00m\n\n-----------------------\n14 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n",
+      "stderr_tail": "",
+      "hash_stable": true
+    },
+    "failing": {
+      "returncode": 2,
+      "summary_line": "14 Tests 13 Failures 0 Ignored",
+      "tests": 14,
+      "failures": 13,
+      "ignored": 0,
+      "stdout_tail": "Compiling tests.out\n./test_react.c:76:test_input_cells_have_value:\u001b[41mFAIL\u001b[00m: Expected 10 Was 0\n./test_react.c:87:test_input_cells_value_can_be_set:\u001b[41mFAIL\u001b[00m: Expected 20 Was 0\n./test_react.c:98:test_compute_cells_calculate_initial_value:\u001b[41mFAIL\u001b[00m: Expected 2 Was 0\n./test_react.c:110:test_compute_cells_take_inputs_in_the_right_order:\u001b[41mFAIL\u001b[00m: Expected 21 Was 0\n./test_react.c:122:test_compute_cells_update_value_when_dependencies_are_changed:\u001b[41mFAIL\u001b[00m: Expected 4 Was 0\n./test_react.c:135:test_compute_cells_can_depend_on_other_compute_cells:\u001b[41mFAIL\u001b[00m: Expected 32 Was 0\n./test_react.c:152:test_compute_cells_fire_callbacks:\u001b[41mFAIL\u001b[00m: Expected 1 Was 0\n./test_react.c:171:test_callbacks_only_fire_on_change:\u001b[41mFAIL\u001b[00m: Expected 1 Was 0\n./test_react.c:187:test_callbacks_do_not_report_already_reported_values:\u001b[41mFAIL\u001b[00m: Expected 3 Was -1\n./test_react.c:209:test_callbacks_can_fire_from_multiple_cells:\u001b[41mFAIL\u001b[00m: Expected 11 Was -1\n./test_react.c:228:test_callbacks_can_be_added_and_removed:\u001b[41mFAIL\u001b[00m: Expected 32 Was -1\n./test_react.c:264:test_removing_a_callback_multiple_times_doesnt_interfere_with_other_callbacks:\u001b[41mFAIL\u001b[00m: Expected 1 Was 0\n./test_react.c:285:test_callbacks_only_called_once_even_if_multiple_dependencies_change:\u001b[41mFAIL\u001b[00m: Expected 1 Was 0\n./test_react.c:334:test_callbacks_not_called_if_dependencies_change_but_output_value_doesnt_change:\u001b[42mPASS\u001b[00m\n\n-----------------------\n14 Tests 13 Failures 0 Ignored \n\u001b[41mFAIL\u001b[00m\n",
+      "stderr_tail": "make: *** [test] Error 13\n",
+      "hash_stable": true,
+      "correctly_failed": true
+    },
+    "empty_selection": {
+      "returncode": 2,
+      "summary_line": null,
+      "tests": 0,
+      "failures": null,
+      "ignored": null,
+      "stdout_tail": "Compiling tests.out\n",
+      "stderr_tail": "c:256:1: error: unused function 'test_removing_a_callback_multiple_times_doesnt_interfere_with_other_callbacks' [-Werror,-Wunused-function]\n  256 | test_removing_a_callback_multiple_times_doesnt_interfere_with_other_callbacks(\n      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n./test_react.c:282:1: error: unused function 'test_callbacks_only_called_once_even_if_multiple_dependencies_change' [-Werror,-Wunused-function]\n  282 | test_callbacks_only_called_once_even_if_multiple_dependencies_change(void)\n      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n./test_react.c:304:1: error: unused function 'test_callbacks_not_called_if_dependencies_change_but_output_value_doesnt_change' [-Werror,-Wunused-function]\n  304 | test_callbacks_not_called_if_dependencies_change_but_output_value_doesnt_change(\n      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n14 errors generated.\nmake: *** [tests.out] Error 1\n",
+      "hash_stable": true
+    }
+  },
+  "problems": []
+}
