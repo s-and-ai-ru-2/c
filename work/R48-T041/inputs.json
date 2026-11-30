@@ -1,0 +1,106 @@
+[
+  {
+    "test": "test_missed_target",
+    "landing_position": [
+      -9.0,
+      9.0
+    ],
+    "expected_score": 0
+  },
+  {
+    "test": "test_on_the_outer_circle",
+    "landing_position": [
+      0.0,
+      10.0
+    ],
+    "expected_score": 1
+  },
+  {
+    "test": "test_on_the_middle_circle",
+    "landing_position": [
+      -5.0,
+      0.0
+    ],
+    "expected_score": 5
+  },
+  {
+    "test": "test_on_the_inner_circle",
+    "landing_position": [
+      0.0,
+      -1.0
+    ],
+    "expected_score": 10
+  },
+  {
+    "test": "test_exactly_on_center",
+    "landing_position": [
+      0.0,
+      0.0
+    ],
+    "expected_score": 10
+  },
+  {
+    "test": "test_near_the_center",
+    "landing_position": [
+      -0.1,
+      -0.1
+    ],
+    "expected_score": 10
+  },
+  {
+    "test": "test_just_within_the_inner_circle",
+    "landing_position": [
+      0.7,
+      0.7
+    ],
+    "expected_score": 10
+  },
+  {
+    "test": "test_just_outside_the_inner_circle",
+    "landing_position": [
+      0.8,
+      -0.8
+    ],
+    "expected_score": 5
+  },
+  {
+    "test": "test_just_within_the_middle_circle",
+    "landing_position": [
+      -3.5,
+      3.5
+    ],
+    "expected_score": 5
+  },
+  {
+    "test": "test_just_outside_the_middle_circle",
+    "landing_position": [
+      -3.6,
+      -3.6
+    ],
+    "expected_score": 1
+  },
+  {
+    "test": "test_just_within_the_outer_circle",
+    "landing_position": [
+      -7.0,
+      7.0
+    ],
+    "expected_score": 1
+  },
+  {
+    "test": "test_just_outside_the_outer_circle",
+    "landing_position": [
+      7.1,
+      -7.1
+    ],
+    "expected_score": 0
+  },
+  {
+    "test": "test_asymmetric_position_between_the_inner_and_middle_circles",
+    "landing_position": [
+      0.5,
+      -4.0
+    ],
+    "expected_score": 5
+  }
+]

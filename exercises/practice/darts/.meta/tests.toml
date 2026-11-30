@@ -4,12 +4,15 @@
 
 [9033f731-0a3a-4d9c-b1c0-34a1c8362afb]
 description = "Missed target"
+comment = "Covered by test_missed_target: sqrt(x*x + y*y) for (-9, 9) exceeds OUTER_CIRCLE_RADIUS, so the <= 10 check does not match and score returns 0."
 
 [4c9f6ff4-c489-45fd-be8a-1fcb08b4d0ba]
 description = "On the outer circle"
+comment = "Covered by test_on_the_outer_circle: sqrt(x*x + y*y) is exactly OUTER_CIRCLE_RADIUS for (0, 10); the <= 10 boundary check awards OUTER_CIRCLE_SCORE (1)."
 
 [14378687-ee58-4c9b-a323-b089d5274be8]
 description = "On the middle circle"
+comment = "Covered by test_on_the_middle_circle: sqrt(x*x + y*y) is exactly MIDDLE_CIRCLE_RADIUS for (-5, 0); after the inner check fails, <= 5 includes this boundary and awards MIDDLE_CIRCLE_SCORE (5)."
 
 [849e2e63-85bd-4fed-bc3b-781ae962e2c9]
 description = "On the inner circle"
