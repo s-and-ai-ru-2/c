@@ -1,0 +1,82 @@
+{
+  "task": "R48-T045",
+  "exercise": "exercises/practice/clock",
+  "test_run": {
+    "tests": 52,
+    "failures": 0,
+    "ignored": 0,
+    "returncode": 0
+  },
+  "scaling_measurements": {
+    "144000": {
+      "minute_loop_iters": 2400,
+      "hour_loop_iters": 100,
+      "samples_ns_per_call": [
+        8500,
+        8400,
+        8400,
+        8400,
+        8400,
+        8400,
+        8400,
+        8400,
+        8400
+      ],
+      "median_ns_per_call": 8400
+    },
+    "1440000": {
+      "minute_loop_iters": 24000,
+      "hour_loop_iters": 1000,
+      "samples_ns_per_call": [
+        82900,
+        82900,
+        83000,
+        82900,
+        83000,
+        83000,
+        83000,
+        82900,
+        83000
+      ],
+      "median_ns_per_call": 83000
+    },
+    "14400000": {
+      "minute_loop_iters": 240000,
+      "hour_loop_iters": 10000,
+      "samples_ns_per_call": [
+        856300,
+        1313500,
+        1899000,
+        1024900,
+        1625300,
+        1482600,
+        731300,
+        732800,
+        406800
+      ],
+      "median_ns_per_call": 1024900
+    }
+  },
+  "median_growth_ratios": [
+    9.880952380952381,
+    12.348192771084337
+  ],
+  "tool_versions": {
+    "python3": "3.9.6",
+    "make": "GNU Make 3.81",
+    "cc": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+  },
+  "benchmark": {
+    "sizes": [
+      144000,
+      1440000,
+      14400000
+    ],
+    "repetitions_per_size": 9,
+    "calls_per_sample": 10,
+    "warmup_calls_per_size": 2
+  },
+  "status": "passed",
+  "started_at_utc": "2026-11-30T17:19:48.922436+00:00",
+  "finished_at_utc": "2026-11-30T17:19:49.880351+00:00"
+}
