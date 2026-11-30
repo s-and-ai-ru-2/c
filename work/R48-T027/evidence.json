@@ -1,0 +1,57 @@
+{
+  "task": "R48-T027",
+  "exercise": "hamming",
+  "timestamp_utc": "2026-11-30T19:43:34.406418+00:00",
+  "tool_versions": {
+    "python": "3.15.2",
+    "cc_version": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make_version": "GNU Make 3.81",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "config_files": {
+    "solution": [
+      "hamming.c",
+      "hamming.h"
+    ],
+    "test": [
+      "test_hamming.c"
+    ],
+    "example": [
+      ".meta/example.c",
+      ".meta/example.h"
+    ]
+  },
+  "expected_micro_output": {
+    "terminated": 4,
+    "embedded_null": 2
+  },
+  "reference_run": {
+    "returncode": 0,
+    "test_ignore_lines_removed": 8,
+    "summary_line": "9 Tests 0 Failures 0 Ignored",
+    "tests": 9,
+    "failures": 0,
+    "ignored": 0,
+    "stdout_tail": "Compiling tests.out\n./test_hamming.c:61:test_empty_strands:\u001b[42mPASS\u001b[00m\n./test_hamming.c:62:test_single_letter_identical_strands:\u001b[42mPASS\u001b[00m\n./test_hamming.c:63:test_single_letter_different_strands:\u001b[42mPASS\u001b[00m\n./test_hamming.c:64:test_long_identical_strands:\u001b[42mPASS\u001b[00m\n./test_hamming.c:65:test_long_different_strands:\u001b[42mPASS\u001b[00m\n./test_hamming.c:66:test_disallow_first_strand_longer:\u001b[42mPASS\u001b[00m\n./test_hamming.c:67:test_disallow_second_strand_longer:\u001b[42mPASS\u001b[00m\n./test_hamming.c:68:test_disallow_empty_first_strand:\u001b[42mPASS\u001b[00m\n./test_hamming.c:69:test_disallow_empty_second_strand:\u001b[42mPASS\u001b[00m\n\n-----------------------\n9 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n",
+    "stderr_tail": ""
+  },
+  "micro_run": {
+    "compiled": true,
+    "compile_stderr": "",
+    "run_returncode": 0,
+    "stdout": "terminated strlen=4\nembedded_null strlen=2\n",
+    "parsed": {
+      "terminated": 4,
+      "embedded_null": 2
+    }
+  },
+  "stub_hashes_before": {
+    "hamming.c": "b3fe202054a291adab1fe030758fd18dd9fde44d0ec464430edf6c5d66a02717",
+    "hamming.h": "399bf2ec7ac6ad81330733bf19c687f1c6c8c3f10e0c1d25db693a4d5ffd01bf"
+  },
+  "stub_hashes_after": {
+    "hamming.c": "b3fe202054a291adab1fe030758fd18dd9fde44d0ec464430edf6c5d66a02717",
+    "hamming.h": "399bf2ec7ac6ad81330733bf19c687f1c6c8c3f10e0c1d25db693a4d5ffd01bf"
+  },
+  "problems": []
+}
