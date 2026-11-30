@@ -1,0 +1,65 @@
+{
+  "task": "R48-T028",
+  "exercise": "kindergarten-garden",
+  "timestamp_utc": "2026-11-30T19:46:21.616644+00:00",
+  "tool_versions": {
+    "python": "3.15.2",
+    "cc_version": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make_version": "GNU Make 3.81",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "config_files": {
+    "solution": [
+      "kindergarten_garden.c",
+      "kindergarten_garden.h"
+    ],
+    "test": [
+      "test_kindergarten_garden.c"
+    ],
+    "example": [
+      ".meta/example.c",
+      ".meta/example.h"
+    ]
+  },
+  "reference_run": {
+    "returncode": 0,
+    "test_ignore_lines_removed": 16,
+    "summary_line": "17 Tests 0 Failures 0 Ignored",
+    "tests": 17,
+    "failures": 0,
+    "ignored": 0,
+    "stdout_tail": "Compiling tests.out\n./test_kindergarten_garden.c:165:test_partial_garden_garden_with_single_student:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:166:test_partial_garden_different_garden_with_single_student:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:167:test_partial_garden_garden_with_two_students:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:168:test_partial_garden_second_student_s_garden:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:169:test_partial_garden_third_student_s_garden:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:170:test_full_garden_for_alice_first_student_s_garden:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:171:test_full_garden_for_bob_second_student_s_garden:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:172:test_full_garden_for_charlie:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:173:test_full_garden_for_david:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:174:test_full_garden_for_eve:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:175:test_full_garden_for_fred:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:176:test_full_garden_for_ginny:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:177:test_full_garden_for_harriet:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:178:test_full_garden_for_ileana:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:179:test_full_garden_for_joseph:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:180:test_full_garden_for_kincaid_second_to_last_student_s_garden:\u001b[42mPASS\u001b[00m\n./test_kindergarten_garden.c:181:test_full_garden_for_larry_last_student_s_garden:\u001b[42mPASS\u001b[00m\n\n-----------------------\n17 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n",
+    "stderr_tail": ""
+  },
+  "real_metadata_result": {
+    "ok": true,
+    "errors": []
+  },
+  "fixture_results": {
+    "missing_example": {
+      "ok": false,
+      "errors": [
+        "files.example: declared file does not exist: .meta/example.c"
+      ],
+      "expected_substring": "declared file does not exist",
+      "failed_for_intended_reason": true
+    },
+    "missing_test": {
+      "ok": false,
+      "errors": [
+        "files.test: declared file does not exist: test_kindergarten_garden_missing.c"
+      ],
+      "expected_substring": "declared file does not exist",
+      "failed_for_intended_reason": true
+    },
+    "path_escape": {
+      "ok": false,
+      "errors": [
+        "files.example: path escapes exercise directory: ../../../../etc/passwd"
+      ],
+      "expected_substring": "escapes exercise directory",
+      "failed_for_intended_reason": true
+    }
+  },
+  "problems": []
+}
