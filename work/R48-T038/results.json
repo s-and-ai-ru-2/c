@@ -1,0 +1,65 @@
+{
+  "real_config": {
+    "expected": "exit 0",
+    "actual": "exit 0",
+    "output": "OK solution: largest_series_product.c\nOK solution: largest_series_product.h\nOK test: test_largest_series_product.c\nOK example: .meta/example.c\nOK example: .meta/example.h\n"
+  },
+  "missing_reference": {
+    "expected": "non-zero exit with 'MISSING example: .meta/example.c'",
+    "actual": "exit 1",
+    "output": "OK solution: largest_series_product.c\nOK solution: largest_series_product.h\nOK test: test_largest_series_product.c\nOK example: .meta/example.h\nMISSING example: .meta/example.c\n",
+    "passed": true
+  },
+  "missing_test": {
+    "expected": "non-zero exit with 'MISSING test: test_largest_series_product.c'",
+    "actual": "exit 1",
+    "output": "OK solution: largest_series_product.c\nOK solution: largest_series_product.h\nOK example: .meta/example.c\nOK example: .meta/example.h\nMISSING test: test_largest_series_product.c\n",
+    "passed": true
+  },
+  "outside_exercise": {
+    "expected": "non-zero exit with 'OUTSIDE solution: ../hello-world/hello_world.c'",
+    "actual": "exit 1",
+    "output": "OK solution: largest_series_product.c\nOK solution: largest_series_product.h\nOK test: test_largest_series_product.c\nOK example: .meta/example.c\nOK example: .meta/example.h\nOUTSIDE solution: ../hello-world/hello_world.c\n",
+    "passed": true
+  },
+  "reference_tests": {
+    "returncode": 0,
+    "tests": 13,
+    "failures": 0,
+    "ignored": 0,
+    "output_tail": "Compiling tests.out\n./test_largest_series_product.c:83:test_finds_the_largest_product_if_span_equals_length:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:84:test_can_find_the_largest_product_of_2_with_numbers_in_order:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:85:test_can_find_the_largest_product_of_2:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:86:test_can_find_the_largest_product_of_3_with_numbers_in_order:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:87:test_can_find_the_largest_product_of_3:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:88:test_can_find_the_largest_product_of_5_with_numbers_in_order:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:89:test_can_get_the_largest_product_of_a_big_number:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:90:test_reports_zero_if_the_only_digits_are_zero:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:91:test_reports_zero_if_all_spans_include_zero:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:92:test_rejects_span_longer_than_string_length:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:93:test_rejects_empty_string_and_nonzero_span:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:94:test_rejects_invalid_character_in_digits:\u001b[42mPASS\u001b[00m\n./test_largest_series_product.c:95:test_rejects_negative_span:\u001b[42mPASS\u001b[00m\n\n-----------------------\n13 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n"
+  },
+  "learner_stub": {
+    "returncode": 2,
+    "tests": 0,
+    "failures": 0,
+    "ignored": 0,
+    "output_tail": "Compiling tests.out\nUndefined symbols for architecture arm64:\n  \"_largest_series_product\", referenced from:\n      _test_finds_the_largest_product_if_span_equals_length in test_largest_series_product-7c3456.o\n      _test_can_find_the_largest_product_of_2_with_numbers_in_order in test_largest_series_product-7c3456.o\n      _test_can_find_the_largest_product_of_2 in test_largest_series_product-7c3456.o\n      _test_can_find_the_largest_product_of_3_with_numbers_in_order in test_largest_series_product-7c3456.o\n      _test_can_find_the_largest_product_of_3 in test_largest_series_product-7c3456.o\n      _test_can_find_the_largest_product_of_5_with_numbers_in_order in test_largest_series_product-7c3456.o\n      _test_can_get_the_largest_product_of_a_big_number in test_largest_series_product-7c3456.o\n      ...\nld: symbol(s) not found for architecture arm64\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\nmake: *** [tests.out] Error 1\n"
+  },
+  "doc": {
+    "expected": "all declared paths named",
+    "missing": []
+  },
+  "tools": {
+    "cc": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make": "GNU Make 3.81",
+    "python": "3.9.6"
+  },
+  "inputs": {
+    "exercise": "exercises/practice/largest-series-product",
+    "config_files": {
+      "solution": [
+        "largest_series_product.c",
+        "largest_series_product.h"
+      ],
+      "test": [
+        "test_largest_series_product.c"
+      ],
+      "example": [
+        ".meta/example.c",
+        ".meta/example.h"
+      ]
+    }
+  },
+  "errors": []
+}
