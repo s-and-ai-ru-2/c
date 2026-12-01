@@ -1,0 +1,52 @@
+{
+  "inputs": {
+    "solution": [
+      "binary_search_tree.c",
+      "binary_search_tree.h"
+    ],
+    "test": [
+      "test_binary_search_tree.c"
+    ],
+    "example": [
+      ".meta/example.c",
+      ".meta/example.h"
+    ]
+  },
+  "versions": {
+    "cc": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make": "GNU Make 3.81",
+    "python3": "Python 3.9.6"
+  },
+  "runs": {
+    "reference": {
+      "expected": [
+        10,
+        0,
+        0
+      ],
+      "actual": [
+        10,
+        0,
+        0
+      ],
+      "returncode": 0,
+      "passed": true,
+      "output": "Compiling tests.out\n./test_binary_search_tree.c:197:test_data_data_is_retained:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:198:test_data_smaller_number_at_left_node:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:199:test_data_same_number_at_left_node:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:200:test_data_greater_number_at_right_node:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:201:test_data_can_create_complex_tree:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:202:test_sorted_data_can_sort_single_number:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:203:test_sorted_data_can_sort_if_second_number_is_smaller_than_first:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:204:test_sorted_data_can_sort_if_second_number_is_same_as_first:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:205:test_sorted_data_can_sort_if_second_number_is_greater_than_first:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:206:test_sorted_data_can_sort_complex_tree:\u001b[42mPASS\u001b[00m\n\n-----------------------\n10 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n"
+    },
+    "alternative": {
+      "expected": [
+        10,
+        0,
+        0
+      ],
+      "actual": [
+        10,
+        0,
+        0
+      ],
+      "returncode": 0,
+      "passed": true,
+      "output": "Compiling tests.out\n./test_binary_search_tree.c:197:test_data_data_is_retained:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:198:test_data_smaller_number_at_left_node:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:199:test_data_same_number_at_left_node:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:200:test_data_greater_number_at_right_node:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:201:test_data_can_create_complex_tree:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:202:test_sorted_data_can_sort_single_number:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:203:test_sorted_data_can_sort_if_second_number_is_smaller_than_first:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:204:test_sorted_data_can_sort_if_second_number_is_same_as_first:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:205:test_sorted_data_can_sort_if_second_number_is_greater_than_first:\u001b[42mPASS\u001b[00m\n./test_binary_search_tree.c:206:test_sorted_data_can_sort_complex_tree:\u001b[42mPASS\u001b[00m\n\n-----------------------\n10 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n"
+    }
+  }
+}
