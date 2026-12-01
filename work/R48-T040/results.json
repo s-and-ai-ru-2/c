@@ -1,0 +1,116 @@
+{
+  "tools": {
+    "cc": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make": "GNU Make 3.81",
+    "python": "3.9.6"
+  },
+  "inputs": {
+    "exercise": "exercises/practice/pangram",
+    "config_files": {
+      "solution": [
+        "pangram.c",
+        "pangram.h"
+      ],
+      "test": [
+        "test_pangram.c"
+      ],
+      "example": [
+        ".meta/example.c"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "test": "test_null",
+      "input": "NULL",
+      "expected": false,
+      "spec_model": false,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_empty_sentence",
+      "input": "\"\"",
+      "expected": false,
+      "spec_model": false,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_perfect_lower_case",
+      "input": "\"abcdefghijklmnopqrstuvwxyz\"",
+      "expected": true,
+      "spec_model": true,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_only_lower_case",
+      "input": "\"the quick brown fox jumps over the lazy dog\"",
+      "expected": true,
+      "spec_model": true,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_missing_the_letter_x",
+      "input": "\"a quick movement of the enemy will jeopardize five gunboats\"",
+      "expected": false,
+      "spec_model": false,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_missing_the_letter_h",
+      "input": "\"five boxing wizards jump quickly at it\"",
+      "expected": false,
+      "spec_model": false,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_with_underscores",
+      "input": "\"the_quick_brown_fox_jumps_over_the_lazy_dog\"",
+      "expected": true,
+      "spec_model": true,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_with_numbers",
+      "input": "\"the 1 quick brown fox jumps over the 2 lazy dogs\"",
+      "expected": true,
+      "spec_model": true,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_missing_letters_replaced_by_numbers",
+      "input": "\"7h3 qu1ck brown fox jumps ov3r 7h3 lazy dog\"",
+      "expected": false,
+      "spec_model": false,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_mixed_case_and_punctuation",
+      "input": "\"\\\"Five quacking Zephyrs jolt my wax bed.\\\"\"",
+      "expected": true,
+      "spec_model": true,
+      "agrees_with_spec": true
+    },
+    {
+      "test": "test_a_m_and_a_m_are_26_different_characters_but_not_a_pangram",
+      "input": "\"abcdefghijklm ABCDEFGHIJKLM\"",
+      "expected": false,
+      "spec_model": false,
+      "agrees_with_spec": true
+    }
+  ],
+  "reference": {
+    "returncode": 0,
+    "tests": 11,
+    "failures": 0,
+    "ignored": 0,
+    "output_tail": "Compiling tests.out\n./test_pangram.c:82:test_null:\u001b[42mPASS\u001b[00m\n./test_pangram.c:84:test_empty_sentence:\u001b[42mPASS\u001b[00m\n./test_pangram.c:85:test_perfect_lower_case:\u001b[42mPASS\u001b[00m\n./test_pangram.c:86:test_only_lower_case:\u001b[42mPASS\u001b[00m\n./test_pangram.c:87:test_missing_the_letter_x:\u001b[42mPASS\u001b[00m\n./test_pangram.c:88:test_missing_the_letter_h:\u001b[42mPASS\u001b[00m\n./test_pangram.c:89:test_with_underscores:\u001b[42mPASS\u001b[00m\n./test_pangram.c:90:test_with_numbers:\u001b[42mPASS\u001b[00m\n./test_pangram.c:91:test_missing_letters_replaced_by_numbers:\u001b[42mPASS\u001b[00m\n./test_pangram.c:92:test_mixed_case_and_punctuation:\u001b[42mPASS\u001b[00m\n./test_pangram.c:93:test_a_m_and_a_m_are_26_different_characters_but_not_a_pangram:\u001b[42mPASS\u001b[00m\n\n-----------------------\n11 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n"
+  },
+  "learner_stub": {
+    "returncode": 2,
+    "tests": 0,
+    "failures": 0,
+    "ignored": 0,
+    "output_tail": "Compiling tests.out\nUndefined symbols for architecture arm64:\n  \"_is_pangram\", referenced from:\n      _test_null in test_pangram-93a4cb.o\n      _test_empty_sentence in test_pangram-93a4cb.o\n      _test_perfect_lower_case in test_pangram-93a4cb.o\n      _test_only_lower_case in test_pangram-93a4cb.o\n      _test_missing_the_letter_x in test_pangram-93a4cb.o\n      _test_missing_the_letter_h in test_pangram-93a4cb.o\n      _test_with_underscores in test_pangram-93a4cb.o\n      ...\nld: symbol(s) not found for architecture arm64\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\nmake: *** [tests.out] Error 1\n"
+  },
+  "errors": []
+}
