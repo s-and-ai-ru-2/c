@@ -1,0 +1,51 @@
+{
+  "tools": {
+    "cc": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make": "GNU Make 3.81",
+    "python": "3.9.6"
+  },
+  "inputs": {
+    "exercise": "exercises/practice/secret-handshake",
+    "config": {
+      "solution": [
+        "secret_handshake.c",
+        "secret_handshake.h"
+      ],
+      "test": [
+        "test_secret_handshake.c"
+      ],
+      "example": [
+        ".meta/example.c",
+        ".meta/example.h"
+      ]
+    }
+  },
+  "runs": [
+    {
+      "label": "reference",
+      "returncode": 0,
+      "tests": 11,
+      "failures": 0,
+      "ignored": 0,
+      "output_tail": "Compiling tests.out\n./test_secret_handshake.c:109:test_commands_wink_for_1:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:110:test_commands_double_blink_for_10:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:111:test_commands_close_your_eyes_for_100:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:112:test_commands_jump_for_1000:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:113:test_commands_combine_two_actions:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:114:test_commands_reverse_two_actions:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:115:test_commands_reversing_one_action_gives_the_same_action:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:116:test_commands_reversing_no_actions_still_gives_no_actions:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:117:test_commands_all_possible_actions:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:118:test_commands_reverse_all_possible_actions:\u001b[42mPASS\u001b[00m\n./test_secret_handshake.c:119:test_commands_do_nothing_for_zero:\u001b[42mPASS\u001b[00m\n\n-----------------------\n11 Tests 0 Failures 0 Ignored \n\u001b[42mOK\u001b[00m\n"
+    },
+    {
+      "label": "learner_stub",
+      "returncode": 2,
+      "tests": 0,
+      "failures": 0,
+      "ignored": 0,
+      "output_tail": "Compiling tests.out\nUndefined symbols for architecture arm64:\n  \"_commands\", referenced from:\n      _test_commands_wink_for_1 in test_secret_handshake-d0a27b.o\n      _test_commands_double_blink_for_10 in test_secret_handshake-d0a27b.o\n      _test_commands_close_your_eyes_for_100 in test_secret_handshake-d0a27b.o\n      _test_commands_jump_for_1000 in test_secret_handshake-d0a27b.o\n      _test_commands_combine_two_actions in test_secret_handshake-d0a27b.o\n      _test_commands_reverse_two_actions in test_secret_handshake-d0a27b.o\n      _test_commands_reversing_one_action_gives_the_same_action in test_secret_handshake-d0a27b.o\n      ...\nld: symbol(s) not found for architecture arm64\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\nmake: *** [tests.out] Error 1\n"
+    }
+  ],
+  "construct": {
+    "reference_allocates": true,
+    "tests_free_result": true
+  },
+  "micro_example": {
+    "expected": "heap:   a=wink b=double blink\nstatic: c=double blink d=double blink\n",
+    "actual": "heap:   a=wink b=double blink\nstatic: c=double blink d=double blink\n",
+    "returncode": 0
+  },
+  "errors": []
+}
