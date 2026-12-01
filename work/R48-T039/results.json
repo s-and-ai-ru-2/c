@@ -1,0 +1,91 @@
+{
+  "tools": {
+    "cc": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "make": "GNU Make 3.81",
+    "python": "3.9.6"
+  },
+  "inputs": {
+    "exercise": "exercises/practice/phone-number",
+    "config_files": {
+      "solution": [
+        "phone_number.c",
+        "phone_number.h"
+      ],
+      "test": [
+        "test_phone_number.c"
+      ],
+      "example": [
+        ".meta/example.c",
+        ".meta/example.h"
+      ]
+    },
+    "learner_files_hashed": [
+      "phone_number.c",
+      "phone_number.h",
+      "test_phone_number.c"
+    ]
+  },
+  "runs": [
+    {
+      "name": "real_reference",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "tests": 18,
+      "failures": 0,
+      "hashes_unchanged": true,
+      "temp_leftovers": [],
+      "finished_before_signal": false,
+      "passed": true,
+      "output_tail": "RESULT tests=18 failures=0 ignored=0 make_rc=0\nexecuted 18 cases, all passed\n"
+    },
+    {
+      "name": "failing_reference",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "tests": 18,
+      "failures": 18,
+      "hashes_unchanged": true,
+      "temp_leftovers": [],
+      "finished_before_signal": false,
+      "passed": true,
+      "output_tail": "c:95:test_invalid_when_more_than_11_digits:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:105:test_invalid_with_letters:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:115:test_invalid_with_punctuations:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:125:test_invalid_if_area_code_starts_with_0:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:135:test_invalid_if_area_code_starts_with_1:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:145:test_invalid_if_exchange_code_starts_with_0:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:155:test_invalid_if_exchange_code_starts_with_1:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:166:test_invalid_if_area_code_starts_with_0_on_valid_11_digit_number:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:177:test_invalid_if_area_code_starts_with_1_on_valid_11_digit_number:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:188:test_invalid_if_exchange_code_starts_with_0_on_valid_11_digit_number:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n./test_phone_number.c:199:test_invalid_if_exchange_code_starts_with_1_on_valid_11_digit_number:\u001b[41mFAIL\u001b[00m: Expected '0000000000' Was '9000000000'\n\n-----------------------\n18 Tests 18 Failures 0 Ignored \n\u001b[41mFAIL\u001b[00m\nmake: *** [test] Error 18\n\n"
+    },
+    {
+      "name": "empty_selection",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "tests": 0,
+      "failures": 0,
+      "hashes_unchanged": true,
+      "temp_leftovers": [],
+      "finished_before_signal": false,
+      "passed": true,
+      "output_tail": "RESULT tests=0 failures=0 ignored=0 make_rc=0\nno test cases were executed\n"
+    },
+    {
+      "name": "learner_stub",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "tests": 0,
+      "failures": 0,
+      "hashes_unchanged": true,
+      "temp_leftovers": [],
+      "finished_before_signal": false,
+      "passed": true,
+      "output_tail": "RESULT tests=0 failures=0 ignored=0 make_rc=2\nCompiling tests.out\nUndefined symbols for architecture arm64:\n  \"_phone_number_clean\", referenced from:\n      _test_cleans_the_number in test_phone_number-c31811.o\n      _test_cleans_numbers_with_dots in test_phone_number-c31811.o\n      _test_cleans_numbers_with_multiple_spaces in test_phone_number-c31811.o\n      _test_invalid_when_9_digits in test_phone_number-c31811.o\n      _test_invalid_when_11_digits_does_not_start_with_a_1 in test_phone_number-c31811.o\n      _test_valid_when_11_digits_and_starting_with_1 in test_phone_number-c31811.o\n      _test_valid_when_11_digits_and_starting_with_1_even_with_punctuation in test_phone_number-c31811.o\n      ...\nld: symbol(s) not found for architecture arm64\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\nmake: *** [tests.out] Error 1\n\n"
+    },
+    {
+      "name": "interrupted",
+      "expected_exit": 130,
+      "actual_exit": 130,
+      "tests": null,
+      "failures": null,
+      "hashes_unchanged": true,
+      "temp_leftovers": [],
+      "finished_before_signal": false,
+      "passed": true,
+      "output_tail": "RESULT interrupted\n"
+    }
+  ],
+  "errors": []
+}
